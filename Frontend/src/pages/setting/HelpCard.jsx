@@ -118,13 +118,13 @@ const HelpCard = () => {
           </div>
           <div className="card-description">
             <p>
-              Hello! I'm Kunal, the developer of Pulse. If you have any questions, feedback, or need assistance
+              Hello! I'm Krish, the developer of AlgoPulse. If you have any questions, feedback, or need assistance
               with the app, please fill out the form below.
             </p>
             <div className="social-links">
               <span>Connect with me on:</span>
               <a
-                href="https://www.linkedin.com/in/kunal-kumar-78094a258/"
+                href="https://www.linkedin.com/in/krish-kumar-7056b324b"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link linkedin"
@@ -138,7 +138,7 @@ const HelpCard = () => {
               <span className="separator">|</span>
 
               <a
-                href="https://x.com/KK_8759"
+                href="https://x.com/KrishKu98485205"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link twitter"
